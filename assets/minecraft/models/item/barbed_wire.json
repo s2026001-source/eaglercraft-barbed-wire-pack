@@ -1,0 +1,27 @@
+{
+  "credit": "Barbed Wire 3D Model for Eaglercraft 26.3",
+  "textures": {
+    "0": "minecraft:item/barbed_wire",
+    "particle": "minecraft:item/barbed_wire"
+  },
+  "elements": [
+    {
+      "from": [0.8, 0.0, 8.0],
+      "to": [15.2, 12.0, 8.0],
+      "rotation": { "angle": 45.0, "axis": "y", "origin": [8.0, 6.0, 8.0] },
+      "faces": {
+        "north": { "uv": [0.0, 0.0, 16.0, 16.0], "texture": "#0" },
+        "south": { "uv": [0.0, 0.0, 16.0, 16.0], "texture": "#0" }
+      }
+    },
+    {
+      "from": [0.8, 0.0, 8.0],
+      "to": [15.2, 12.0, 8.0],
+      "rotation": { "angle": -45.0, "axis": "y", "origin": [8.0, 6.0, 8.0] },
+      "faces": {
+        "north": { "uv": [0.0, 0.0, 16.0, 16.0], "texture": "#0" },
+        "south": { "uv": [0.0, 0.0, 16.0, 16.0], "texture": "#0" }
+      }
+    }
+  ]
+}
